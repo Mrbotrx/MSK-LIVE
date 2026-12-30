@@ -1,0 +1,68 @@
+[
+  {
+    "id": "Live_Main",
+    "name": "Live_Main",
+    "transition": "CUT",
+    "sources": [
+      { "id": "src_cam_main", "name": "Primary Camera", "type": "CAMERA", "visible": true, "locked": false, "zOrder": 0, "x": 0.0, "y": 0.0, "widthNorm": 1.0, "heightNorm": 1.0, "opacity": 1.0, "payload": "back" },
+      { "id": "src_logo_main", "name": "MSK LIVE Logo", "type": "LOGO", "visible": true, "locked": true, "zOrder": 1, "x": 0.03, "y": 0.04, "widthNorm": 0.14, "heightNorm": 0.10, "opacity": 0.95, "payload": "msk_live_logo" }
+    ]
+  },
+  {
+    "id": "Protect_Slate",
+    "name": "Protect_Slate",
+    "transition": "FADE",
+    "sources": [
+      { "id": "src_protect_text", "name": "Stream Protected Message", "type": "TEXT", "visible": true, "locked": true, "zOrder": 1, "x": 0.1, "y": 0.42, "widthNorm": 0.8, "heightNorm": 0.2, "opacity": 1.0, "payload": "Stream is not live right now. It will start shortly." },
+      { "id": "src_protect_logo", "name": "MSK LIVE Slate Logo", "type": "LOGO", "visible": true, "locked": true, "zOrder": 2, "x": 0.42, "y": 0.2, "widthNorm": 0.16, "heightNorm": 0.16, "opacity": 1.0, "payload": "msk_live_logo" }
+    ]
+  },
+  {
+    "id": "Ads_Break",
+    "name": "Ads_Break",
+    "transition": "FADE",
+    "sources": [
+      { "id": "src_ad_media", "name": "Local Sponsor Video", "type": "VIDEO", "visible": true, "locked": false, "zOrder": 0, "x": 0.0, "y": 0.0, "widthNorm": 1.0, "heightNorm": 1.0, "opacity": 1.0, "payload": "" }
+    ]
+  },
+  {
+    "id": "URL_Screen",
+    "name": "URL_Screen",
+    "transition": "CUT",
+    "sources": [
+      { "id": "src_browser", "name": "Web Overlay Source", "type": "BROWSER", "visible": true, "locked": false, "zOrder": 0, "x": 0.0, "y": 0.0, "widthNorm": 1.0, "heightNorm": 1.0, "opacity": 1.0, "payload": "https://example.com" }
+    ]
+  },
+  {
+    "id": "Playlist_Queue",
+    "name": "Playlist_Queue",
+    "transition": "CUT",
+    "sources": [
+      { "id": "src_playlist_video", "name": "Playlist Channel Feed", "type": "VIDEO", "visible": true, "locked": false, "zOrder": 0, "x": 0.0, "y": 0.0, "widthNorm": 1.0, "heightNorm": 1.0, "opacity": 1.0, "payload": "" }
+    ]
+  },
+  {
+    "id": "Starting_Soon",
+    "name": "Starting_Soon",
+    "transition": "FADE",
+    "sources": [
+      { "id": "src_starting_txt", "name": "Starting Soon Banner", "type": "TEXT", "visible": true, "locked": false, "zOrder": 1, "x": 0.12, "y": 0.45, "widthNorm": 0.76, "heightNorm": 0.15, "opacity": 1.0, "payload": "MSK LIVE Broadcast Starting Soon..." }
+    ]
+  },
+  {
+    "id": "Ending_Screen",
+    "name": "Ending_Screen",
+    "transition": "FADE",
+    "sources": [
+      { "id": "src_ending_txt", "name": "Thank You Banner", "type": "TEXT", "visible": true, "locked": false, "zOrder": 1, "x": 0.12, "y": 0.45, "widthNorm": 0.76, "heightNorm": 0.15, "opacity": 1.0, "payload": "Thanks for watching MSK LIVE!" }
+    ]
+  },
+  {
+    "id": "Maintenance",
+    "name": "Maintenance",
+    "transition": "CUT",
+    "sources": [
+      { "id": "src_maint_txt", "name": "Maintenance Notice", "type": "TEXT", "visible": true, "locked": true, "zOrder": 1, "x": 0.1, "y": 0.44, "widthNorm": 0.8, "heightNorm": 0.16, "opacity": 1.0, "payload": "Channel is under scheduled maintenance. Please stay tuned." }
+    ]
+  }
+]
