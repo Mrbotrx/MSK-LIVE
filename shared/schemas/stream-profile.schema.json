@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StreamProfile",
+  "type": "object",
+  "required": ["id", "name", "width", "height", "fps", "videoBitrateKbps", "audioBitrateKbps", "keyframeIntervalSec"],
+  "properties": {
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "width": { "type": "integer", "minimum": 320, "maximum": 3840 },
+    "height": { "type": "integer", "minimum": 240, "maximum": 2160 },
+    "fps": { "type": "integer", "enum": [15, 24, 25, 30, 50, 60] },
+    "videoBitrateKbps": { "type": "integer", "minimum": 300, "maximum": 25000 },
+    "audioBitrateKbps": { "type": "integer", "minimum": 48, "maximum": 320 },
+    "keyframeIntervalSec": { "type": "integer", "minimum": 1, "maximum": 10 },
+    "useHardwareEncoder": { "type": "boolean" },
+    "isCustom": { "type": "boolean" }
+  }
+}
