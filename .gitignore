@@ -1,0 +1,31 @@
+# Android / Gradle
+*.apk
+*.aab
+*.ap_
+*.dex
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+*.jks
+*.keystore
+
+# Windows / .NET / Inno Setup
+windows/*/bin/
+windows/*/obj/
+windows/.vs/
+windows/publish/
+windows/installer/Output/
+*.exe
+*.msi
+*.pfx
+*.p12
+*.user
+*.suo
+
+# Logs & Secrets
+*.log
+.env
+secrets/
