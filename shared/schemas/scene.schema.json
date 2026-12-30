@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BroadcastScene",
+  "type": "object",
+  "required": ["id", "name", "sources"],
+  "properties": {
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "transition": { "type": "string", "enum": ["CUT", "FADE"] },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "type", "visible", "locked", "zOrder", "x", "y", "widthNorm", "heightNorm", "opacity"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "type": { "type": "string", "enum": ["CAMERA", "MICROPHONE", "IMAGE", "TEXT", "VIDEO", "BROWSER", "LOGO", "OVERLAY"] },
+          "visible": { "type": "boolean" },
+          "locked": { "type": "boolean" },
+          "zOrder": { "type": "integer" },
+          "x": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+          "y": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+          "widthNorm": { "type": "number", "minimum": 0.05, "maximum": 1.0 },
+          "heightNorm": { "type": "number", "minimum": 0.05, "maximum": 1.0 },
+          "opacity": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+          "payload": { "type": "string" }
+        }
+      }
+    }
+  }
+}
