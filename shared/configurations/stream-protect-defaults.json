@@ -1,0 +1,14 @@
+{
+  "dialogTitle": "Stream Protected",
+  "defaultMessage": "Stream is not live right now. It will start shortly.",
+  "dialogMessage": "The stream is currently offline. It will start shortly.\nPlease stay tuned.",
+  "shortMessage": "Stream is currently offline. It will start shortly.",
+  "canvasWidth": 1920,
+  "canvasHeight": 1080,
+  "backgroundColorHex": "#0A0F1E",
+  "accentColorHex": "#00D4FF",
+  "textColorHex": "#F8FAFC",
+  "fontSizeSp": 42,
+  "showLogo": true,
+  "autoRecoverOnReconnect": true
+}
