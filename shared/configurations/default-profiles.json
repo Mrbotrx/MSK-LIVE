@@ -1,0 +1,62 @@
+[
+  {
+    "id": "profile_low",
+    "name": "Low Bandwidth",
+    "width": 854,
+    "height": 480,
+    "fps": 24,
+    "videoBitrateKbps": 900,
+    "audioBitrateKbps": 96,
+    "keyframeIntervalSec": 2,
+    "useHardwareEncoder": true,
+    "isCustom": false
+  },
+  {
+    "id": "profile_standard",
+    "name": "Standard",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "videoBitrateKbps": 2500,
+    "audioBitrateKbps": 128,
+    "keyframeIntervalSec": 2,
+    "useHardwareEncoder": true,
+    "isCustom": false
+  },
+  {
+    "id": "profile_hd",
+    "name": "HD",
+    "width": 1280,
+    "height": 720,
+    "fps": 60,
+    "videoBitrateKbps": 4000,
+    "audioBitrateKbps": 160,
+    "keyframeIntervalSec": 2,
+    "useHardwareEncoder": true,
+    "isCustom": false
+  },
+  {
+    "id": "profile_fhd",
+    "name": "Full HD",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "videoBitrateKbps": 5500,
+    "audioBitrateKbps": 192,
+    "keyframeIntervalSec": 2,
+    "useHardwareEncoder": true,
+    "isCustom": false
+  },
+  {
+    "id": "profile_custom",
+    "name": "Custom",
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "videoBitrateKbps": 6500,
+    "audioBitrateKbps": 192,
+    "keyframeIntervalSec": 2,
+    "useHardwareEncoder": true,
+    "isCustom": true
+  }
+]
